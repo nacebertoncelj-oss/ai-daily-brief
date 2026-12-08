@@ -1,6 +1,6 @@
 # My AI Newsroom
 
-A personal daily AI news brief for a product designer who builds with Claude. Static site, no dependencies.
+A personal daily AI news brief for a product engineer who builds with Claude. Static site, no dependencies.
 
 ## How it works
 - `run.sh` (launchd job `com.aidailybrief.daily.plist`, every 5 min, once a day after 05:00) runs a headless
