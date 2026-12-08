@@ -1,4 +1,4 @@
-# AI Daily Brief
+# My AI Daily Brief
 
 A personal daily AI news brief for a product designer who builds with Claude. Static site, no dependencies.
 
