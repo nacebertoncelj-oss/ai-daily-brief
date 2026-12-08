@@ -1,0 +1,11 @@
+{
+  "name": "ai-daily-brief",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node build.mjs",
+    "lint": "node --check build.mjs && node --check lib.mjs && node --check fetch-images.mjs && node --check versions/v3.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

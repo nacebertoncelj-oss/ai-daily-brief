@@ -1,0 +1,62 @@
+/* Shared by all three versions: reset, media frames, focus, and the version switcher. */
+:root {
+  --font: Verdana, Geneva, sans-serif;
+  --switcher-bg: #1d1d1f;
+  --switcher-text: rgba(255, 255, 255, 0.72);
+  --switcher-text-hover: #ffffff;
+  --switcher-current-bg: #ffffff;
+  --switcher-current-text: #1d1d1f;
+  --switcher-border: rgba(255, 255, 255, 0.14);
+  --switcher-shadow: 0 4px 16px rgba(0, 0, 0, 0.16);
+  --switcher-offset: 16px;
+  --switcher-pad: 4px;
+  --switcher-item-pad-y: 8px;
+  --switcher-item-pad-x: 14px;
+  --switcher-size: 14px;
+  --switcher-clearance: 96px;
+  --pill: 999px;
+  --switcher-radius-wrap: 22px;
+  --switcher-radius-wrap-item: 18px;
+  --img-ratio: 1.91 / 1;
+  --focus-width: 2px;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: var(--font); padding-bottom: var(--switcher-clearance); }
+h1, h2, h3, p, ul, ol { margin: 0; }
+h1, h2, h3 { overflow-wrap: anywhere; }
+ul, ol { padding: 0; list-style: none; }
+img { display: block; max-width: 100%; }
+
+/* Media: images show whole at their own ratio (most are 1.91:1 text cards, never cropped).
+   Fixed frames letterbox with contain; only small thumbnails crop. No text over images. */
+.media { position: relative; overflow: hidden; }
+.media img { width: 100%; height: auto; }
+.media.is-fallback { aspect-ratio: var(--img-ratio); }
+.media.thumb img { height: 100%; object-fit: cover; }
+.fallback { position: absolute; inset: 0; display: flex; flex-direction: column; overflow: hidden; }
+.fb-initials, .fb-title { display: none; }
+.ext { width: 0.75em; height: 0.75em; margin-left: 0.35em; vertical-align: baseline; flex: none; }
+
+/* Version switcher: a quiet prototype control, always reachable. */
+.switcher {
+  position: fixed; left: var(--switcher-offset); bottom: var(--switcher-offset); z-index: 100;
+  display: flex; gap: var(--switcher-pad); padding: var(--switcher-pad);
+  background: var(--switcher-bg); border: 1px solid var(--switcher-border); border-radius: var(--pill);
+  box-shadow: var(--switcher-shadow);
+  font-family: var(--font); font-size: var(--switcher-size); line-height: 1.25;
+}
+.switcher a {
+  padding: var(--switcher-item-pad-y) var(--switcher-item-pad-x); border-radius: var(--pill);
+  color: var(--switcher-text); text-decoration: none; white-space: nowrap;
+}
+.switcher a:hover { color: var(--switcher-text-hover); }
+.switcher a[aria-current] { background: var(--switcher-current-bg); color: var(--switcher-current-text); font-weight: bold; }
+.switcher a:focus-visible { outline: var(--focus-width) solid var(--switcher-text-hover); outline-offset: var(--focus-width); }
+
+@media (max-width: 560px) {
+  :root { --switcher-offset: 8px; --switcher-item-pad-x: 8px; --switcher-clearance: 88px; }
+  .switcher { right: var(--switcher-offset); border-radius: var(--switcher-radius-wrap); }
+  .switcher a { flex: 1; text-align: center; white-space: normal; border-radius: var(--switcher-radius-wrap-item); display: flex; align-items: center; justify-content: center; }
+}

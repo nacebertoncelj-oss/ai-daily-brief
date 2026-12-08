@@ -1,0 +1,11 @@
+.env*
+!.env.example
+.DS_Store
+node_modules/
+logs/
+state/attempts-*
+data/rejected/
+*.zip
+*.mp4
+*.mov
+.claude/

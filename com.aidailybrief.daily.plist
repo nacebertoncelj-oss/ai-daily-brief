@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.aidailybrief.daily</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>/Users/nacebertoncelj/Coding/BernaDigital/ai-daily-brief/run.sh</string>
+  </array>
+  <!-- Every 5 minutes (a run missed during sleep fires soon after wake); run.sh exits at once
+       unless today's brief is still missing. -->
+  <key>StartInterval</key>
+  <integer>300</integer>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>/Users/nacebertoncelj/Coding/BernaDigital/ai-daily-brief/logs/launchd.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/nacebertoncelj/Coding/BernaDigital/ai-daily-brief/logs/launchd.log</string>
+</dict>
+</plist>
