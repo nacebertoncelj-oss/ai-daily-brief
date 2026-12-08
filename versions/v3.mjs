@@ -82,7 +82,7 @@ const FRESH = `<script>
 })();
 </script>`;
 
-const mast = (root) => `<a class="mast" href="${root}index.html"><span class="mast-1">My AI Daily</span> <span class="mast-2">Brief</span></a>`;
+const mast = (root) => `<a class="mast" href="${root}index.html"><span class="mast-1">My AI</span> <span class="mast-2">Newsroom</span></a>`;
 const allLink = (root, archive) => `<a class="all-link" href="${root}archive.html"${archive ? ' aria-current="page"' : ""}>All briefs</a>`;
 const dayLink = (root, d, cls, label, inner, current) =>
   `<a class="${cls} has-brief" data-date="${d}" href="${root}b/${d}.html" aria-label="Brief for ${label}"${d === current ? ' aria-current="page"' : ""}>${inner}</a>`;

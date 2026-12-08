@@ -77,25 +77,25 @@ for (const v of VERSIONS) {
     // briefs are newest first: older = index + 1.
     briefs.forEach((b, n) => {
       const links = { prev: briefs[n + 1]?.date, next: briefs[n - 1]?.date };
-      const title = `${longDate(b.date)} · My AI Daily Brief`;
+      const title = `${longDate(b.date)} · My AI Newsroom`;
       writeFileSync(`${dir}/b/${b.date}.html`, page(v, { title, root: "../", path: `b/${b.date}.html`, body: R.brief(b, "../", links) }));
       if (n === 0) writeFileSync(`${dir}/index.html`, page(v, { title, root: "", path: "index.html", body: R.brief(b, "", { ...links, current: "today" }) }));
     });
   } else {
-    writeFileSync(`${dir}/index.html`, page(v, { title: "My AI Daily Brief", root: "", path: "index.html", body: R.empty("") }));
+    writeFileSync(`${dir}/index.html`, page(v, { title: "My AI Newsroom", root: "", path: "index.html", body: R.empty("") }));
   }
-  writeFileSync(`${dir}/archive.html`, page(v, { title: "Archive · My AI Daily Brief", root: "", path: "archive.html", body: R.archive(briefs, "") }));
+  writeFileSync(`${dir}/archive.html`, page(v, { title: "Archive · My AI Newsroom", root: "", path: "archive.html", body: R.archive(briefs, "") }));
 }
 
 // Root pages open the last chosen version (default: the first in VERSION_IDS).
-const redirect = (path) => `${head("My AI Daily Brief", "")}
+const redirect = (path) => `${head("My AI Newsroom", "")}
 <body>
 <script>
 var v = "${VERSIONS[0].id}";
 try { var s = localStorage.getItem("${STORE_KEY}"); if (${JSON.stringify(VERSIONS.map((o) => o.id))}.indexOf(s) >= 0) v = s; } catch (e) {}
 location.replace(v + "/${path}");
 </script>
-<p style="font-family: Verdana, sans-serif"><a href="${VERSIONS[0].id}/${path}">Open My AI Daily Brief</a></p>
+<p style="font-family: Verdana, sans-serif"><a href="${VERSIONS[0].id}/${path}">Open My AI Newsroom</a></p>
 </body>
 </html>
 `;

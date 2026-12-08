@@ -1,4 +1,4 @@
-You are writing today's My AI Daily Brief. Work only inside this folder.
+You are writing today's brief for My AI Newsroom. Work only inside this folder.
 
 Today is {{TODAY}}. Collect what was published since {{SINCE}} (the previous brief).
 

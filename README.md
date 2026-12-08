@@ -1,4 +1,4 @@
-# My AI Daily Brief
+# My AI Newsroom
 
 A one-page morning brief of the most important AI news for a designer who builds with Claude,
 written each day by a scheduled Claude Code run and published as a static site.
