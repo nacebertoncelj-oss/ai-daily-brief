@@ -31,12 +31,7 @@ const briefs = (existsSync("data/briefs") ? readdirSync("data/briefs") : [])
   });
 
 
-const favicon =
-  "data:image/svg+xml," +
-  encodeURIComponent(
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#1f5a85"/>` +
-    `<text x="16" y="23" font-family="Verdana,sans-serif" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">B</text></svg>`
-  );
+const favicon = "data:image/svg+xml," + encodeURIComponent(readFileSync(`${SITE}/favicon.svg`, "utf8").trim());
 const head = (title, css) => `<!DOCTYPE html>
 <html lang="en">
 <head>

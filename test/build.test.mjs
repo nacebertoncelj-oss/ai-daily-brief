@@ -10,7 +10,7 @@ const root = new URL("..", import.meta.url).pathname;
 
 function buildWith(briefs) {
   const dir = mkdtempSync(join(tmpdir(), "adb-"));
-  for (const f of ["build.mjs", "lib.mjs", "versions", "site/css"]) cpSync(join(root, f), join(dir, f), { recursive: true });
+  for (const f of ["build.mjs", "lib.mjs", "versions", "site/css", "site/favicon.svg"]) cpSync(join(root, f), join(dir, f), { recursive: true });
   mkdirSync(join(dir, "data/briefs"), { recursive: true });
   for (const [name, body] of Object.entries(briefs)) writeFileSync(join(dir, "data/briefs", name), body);
   execFileSync("node", ["build.mjs"], { cwd: dir });
