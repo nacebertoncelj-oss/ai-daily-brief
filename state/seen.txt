@@ -7,3 +7,13 @@ https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-eval
 https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
 https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/
 https://claude.com/changelog/claude-tag-read-only-github-access
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+https://claude.com/changelog/cyber-safeguards-cryptanalysis
+https://github.com/anthropics/claude-code/releases/tag/v2.1.340
+https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/
+https://claude.com/changelog/claude-tag-in-slack-is-generally-available
+https://openrouter.ai/state-of-ai/2026
+https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/
+https://simonwillison.net/2026/Dec/8/earshot/
+https://openai.com/index/vulnerability-response-with-ai
