@@ -56,9 +56,11 @@ claude -p "$PROMPT" \
   --strict-mcp-config \
   --permission-mode acceptEdits \
   --allowedTools "Read" "Write" "Edit" "Glob" "Grep" "WebFetch" "WebSearch" "Bash(curl:*)" \
+  --disallowedTools "ScheduleWakeup" \
   < /dev/null &
 CLAUDE_PID=$!
-# Hard limit: stop claude after 30 minutes.
+# Hard limit: stop claude after 30 minutes. (ScheduleWakeup is off: a pending wakeup keeps claude -p
+# open after the brief is written, until this limit.)
 ( sleep 1800; kill $CLAUDE_PID ) 2>/dev/null &
 WATCHDOG_PID=$!
 wait $CLAUDE_PID
