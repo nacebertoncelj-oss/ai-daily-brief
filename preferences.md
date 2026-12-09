@@ -3,7 +3,7 @@
 Plain text. The daily run reads this before scoring. Edit any line to tune the brief.
 
 ## Who I am
-- Lead product designer. I work with Claude and Claude Code every day: designing in Figma,
+- Product engineer and software engineer, with a background in product design. I work with Claude and Claude Code every day: designing in Figma,
   building prototypes and small apps (web, SwiftUI) with Claude Code, and using MCP
   connectors (Figma, Slack, Google Workspace).
 
