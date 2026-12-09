@@ -83,14 +83,13 @@ const FRESH = `<script>
 </script>`;
 
 const mast = (root) => `<a class="mast" href="${root}index.html"><span class="mast-1">My AI</span> <span class="mast-2">Newsroom</span></a>`;
-const allLink = (root, archive) => `<a class="all-link" href="${root}archive.html"${archive ? ' aria-current="page"' : ""}>All briefs</a>`;
 const dayLink = (root, d, cls, label, inner, current) =>
   `<a class="${cls} has-brief" data-date="${d}" href="${root}b/${d}.html" aria-label="Brief for ${label}"${d === current ? ' aria-current="page"' : ""}>${inner}</a>`;
 const longLabel = (d) => h.fmt(d, { weekday: "long", day: "numeric", month: "long" });
 
 // Fantastical: the open day set large like the app's date header, the update time as a chip,
 //    and a five-week mini calendar with a dot under each day that has a brief.
-function sbFantastical(root, { b, current, archive }) {
+function sbFantastical(root, { b, current }) {
   const w = when(b);
   const focus = current || b?.date || TODAY;
   const dow = (new Date(`${TODAY}T12:00:00Z`).getUTCDay() + 6) % 7;
@@ -112,7 +111,6 @@ function sbFantastical(root, { b, current, archive }) {
   <nav class="fx-cal" aria-label="Briefs by day">
     <p class="fx-range">${h.fmt(start, { day: "numeric", month: "short" })} – ${h.fmt(addDays(start, 34), { day: "numeric", month: "short" })}</p>
     <div class="fx-grid">${["M", "T", "W", "T", "F", "S", "S"].map((x) => `<span class="dow" aria-hidden="true">${x}</span>`).join("")}${cells}</div>
-    <p class="fx-note">${allLink(root, archive)}<span>Dotted days have a brief</span></p>
   </nav>
 </div>`;
 }
@@ -175,7 +173,7 @@ export default {
   },
   archive(list, root) {
     const up = `${root}../`;
-    return shell(root, { b: list[0], archive: true }, `<header class="page-head"><p class="kicker">${plural(list.length, "brief", "briefs")} so far</p><h1>All briefs</h1></header>
+    return shell(root, { b: list[0] }, `<header class="page-head"><p class="kicker">${plural(list.length, "brief", "briefs")} so far</p><h1>All briefs</h1></header>
 ${list.length ? `<div class="grid grid-brief">${list.map((b, n) => {
       const top = tiers(b).top || {};
       return `<article class="card card-brief">

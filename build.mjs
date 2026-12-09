@@ -62,16 +62,16 @@ ${VERSIONS.length > 1 ? switcher(v, root, path) : ""}
 
 
 // Clean outputs from this and older builds; site/img and site/css stay.
-for (const p of ["b", "archive.html", "style.css", "verge", "linear", "newsroom", "v2", "v4", ...VERSIONS.map((v) => v.id)]) rmSync(`${SITE}/${p}`, { recursive: true, force: true });
+for (const p of ["b", "archive.html", "style.css", "verge", "linear", "newsroom", "v2", "v4", "v3a", "v3b", "v3c", ...VERSIONS.map((v) => v.id)]) rmSync(`${SITE}/${p}`, { recursive: true, force: true });
 
 for (const v of VERSIONS) {
   const R = v.R;
   const dir = `${SITE}/${v.id}`;
   mkdirSync(`${dir}/b`, { recursive: true });
   if (briefs.length) {
-    // briefs are newest first: older = index + 1.
+    // briefs are newest first: newer = index - 1.
     briefs.forEach((b, n) => {
-      const links = { prev: briefs[n + 1]?.date, next: briefs[n - 1]?.date };
+      const links = { next: briefs[n - 1]?.date };
       const title = `${longDate(b.date)} · My AI Newsroom`;
       writeFileSync(`${dir}/b/${b.date}.html`, page(v, { title, root: "../", path: `b/${b.date}.html`, body: R.brief(b, "../", links) }));
       if (n === 0) writeFileSync(`${dir}/index.html`, page(v, { title, root: "", path: "index.html", body: R.brief(b, "", { ...links, current: "today" }) }));

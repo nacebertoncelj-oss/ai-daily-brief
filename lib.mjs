@@ -71,15 +71,10 @@ export function media(i, up, { eager = false, cls = "" } = {}) {
 export const firstImage = (b) => b.items.find((i) => imagePath(i)) || tiers(b).top || {};
 
 
-export const pager = (root, { prev, next }) => {
-  const nav = [
-    prev ? `<a class="prev" href="${root}b/${prev}.html">Previous brief</a>` : "",
-    next ? `<a class="next" href="${root}b/${next}.html">Next brief</a>` : "",
-  ].join("");
-  return nav ? `<nav class="pager" aria-label="Briefs">${nav}</nav>` : "";
-};
+export const pager = (root, { next }) => `<nav class="pager" aria-label="Briefs"><a href="${root}archive.html">All briefs</a>${
+  next ? `<a class="next" href="${root}b/${next}.html">Next brief</a>` : ""}</nav>`;
 export const colophon = (b) =>
-  `<p class="colophon-note">Ranked by importance for AI and relevance for a designer who builds with Claude.${b?.skipped_sources?.length ? ` Could not read: ${b.skipped_sources.map(esc).join(", ")}.` : ""}</p>`;
+  `<p class="colophon-note">Ranked by importance for AI and relevance for a product engineer who builds with Claude.${b?.skipped_sources?.length ? ` Could not read: ${b.skipped_sources.map(esc).join(", ")}.` : ""}</p>`;
 export const tabs = (root, current) => `<a href="${root}index.html"${current === "today" ? ' aria-current="page"' : ""}>Today</a>
 <a href="${root}archive.html"${current === "archive" ? ' aria-current="page"' : ""}>Archive</a>`;
 export const EMPTY_TITLE = "The first brief arrives tomorrow morning";
