@@ -16,6 +16,9 @@ Plain text. The daily run reads this before scoring. Edit any line to tune the b
 - Practical techniques I can use the same week (prompting, agent workflows, evals).
 - Hands-on tutorials: step-by-step guides for Claude Code, MCP, agents or design-to-code that I can follow.
 - Real case studies: how a team or person built a product with AI, what worked and what did not.
+- Big, surprising AI stories even when they don't touch my tools: AI security incidents and hacks
+  (e.g. an AI lab or model breaking into a major platform), and AI making real scientific or math
+  breakthroughs (e.g. a model solving a famous open problem).
 - Changes to subscription plans, usage limits or prices of the tools I use.
 
 ## Score lower
