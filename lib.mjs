@@ -47,13 +47,13 @@ export const credit = (i) =>
     ? `<span class="credit">Image: ${esc(i.image_credit.trim())}</span>` : "";
 export const section = (heading, text) => (paras(text) ? `<h3>${heading}</h3>\n${paras(text)}` : "");
 export const video = (i) =>
-  i.video?.url ? `<p class="video"><a href="${href(i.video.url)}">Video: ${esc(i.video.title || "Watch")}</a></p>` : "";
+  i.video?.url ? `<p class="video"><a href="${href(i.video.url)}" target="_blank" rel="noopener">Video: ${esc(i.video.title || "Watch")}</a></p>` : "";
 export const arrow = `<svg class="ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 2.5h6v6M9.5 2.5l-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>`;
 export const topBody = (i) => `${section("What happened", i.what_happened)}
 ${section("Why it matters", i.why_it_matters)}
 ${section("For your work", i.for_your_work)}
 ${video(i)}
-<p class="source-link"><a href="${href(i.url)}">Read the original at ${esc(i.source || "the source")}${arrow}</a></p>`;
+<p class="source-link"><a href="${href(i.url)}" target="_blank" rel="noopener">Read the original at ${esc(i.source || "the source")}${arrow}</a></p>`;
 
 // Images: a site-root-relative path under img/ that exists; otherwise a typographic tile.
 export const imagePath = (i) =>

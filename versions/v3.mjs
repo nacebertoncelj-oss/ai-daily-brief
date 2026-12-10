@@ -26,7 +26,7 @@ const storyBody = (i) => `<div class="feature-body">
   </div>
   <div class="feature-foot">
     ${video(i)}
-    <p class="source-link"><a href="${href(i.url)}">Read the original at ${esc(i.source || "the source")}${arrow}</a></p>
+    <p class="source-link"><a href="${href(i.url)}" target="_blank" rel="noopener">Read the original at ${esc(i.source || "the source")}${arrow}</a></p>
   </div>`;
 
 const meta = (i) => `<p class="meta">${shortDate(i.published) ? `<span>${shortDate(i.published)}</span>` : ""}${credit(i)}${scores(i)}</p>`;
@@ -131,7 +131,7 @@ function card(i, up, n, size) {
   ${field(i, up, n)}
   <div class="card-text">
     <p class="eyebrow">${esc(i.source)}${arrow}</p>
-    <h3 class="card-title"><a href="${href(i.url)}">${esc(i.title)}</a></h3>
+    <h3 class="card-title"><a href="${href(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a></h3>
     ${i.summary ? `<p class="card-summary">${esc(i.summary)}</p>` : ""}
     ${video(i)}
     ${meta(i)}
@@ -154,7 +154,7 @@ export default {
     ${field(top, up, n++, { eager: true })}
     <div class="feature-head">
       <p class="eyebrow">Top story · ${esc(top.source)}${arrow}</p>
-      <h2 class="feature-title"><a href="${href(top.url)}">${esc(top.title)}</a></h2>
+      <h2 class="feature-title"><a href="${href(top.url)}" target="_blank" rel="noopener">${esc(top.title)}</a></h2>
       ${meta(top)}
     </div>
   </div>
