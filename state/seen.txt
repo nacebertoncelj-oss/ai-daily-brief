@@ -17,3 +17,12 @@ https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
 https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/
 https://simonwillison.net/2026/Dec/8/earshot/
 https://openai.com/index/vulnerability-response-with-ai
+https://claude.com/changelog/async-tools-keep-claude-working
+https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent
+https://claude.com/changelog/explore-is-now-in-beta
+https://github.com/anthropics/claude-code/releases/tag/v2.1.341
+https://claude.com/changelog/microsoft-365-write-tools-turning-on
+https://simonwillison.net/2026/Dec/9/running-local-llms/
+https://openai.com/index/how-much-water-and-electricity-does-ai-use
+https://openai.com/index/violence-interventions-in-chatgpt
