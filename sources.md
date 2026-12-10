@@ -18,6 +18,12 @@ Feeds (RSS/Atom) are preferred where they exist because they carry dates.
 - Figma blog — https://www.figma.com/blog/feed/atom.xml
 - Figma release notes — https://www.figma.com/release-notes/feed/atom.xml
 
+## Newsletters
+- Latent Space — https://www.latent.space/feed — AI engineering, practical deep dives
+- Ben's Bites — https://www.bensbites.com/feed — AI products and how people build with them
+- The Pragmatic Engineer — https://newsletter.pragmaticengineer.com/feed — how real teams build with AI
+- Lenny's Newsletter — https://www.lennysnewsletter.com/feed — product case studies; only AI-related posts
+
 ## General AI news
 - Simon Willison — https://simonwillison.net/atom/everything/
 - The Verge AI — https://www.theverge.com/rss/ai-artificial-intelligence/index.xml

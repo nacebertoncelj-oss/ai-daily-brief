@@ -14,6 +14,8 @@ Plain text. The daily run reads this before scoring. Edit any line to tune the b
   code-to-design, prototyping with AI, AI in design tools.
 - Big model releases from any lab, when they are a real step up in capability.
 - Practical techniques I can use the same week (prompting, agent workflows, evals).
+- Hands-on tutorials: step-by-step guides for Claude Code, MCP, agents or design-to-code that I can follow.
+- Real case studies: how a team or person built a product with AI, what worked and what did not.
 - Changes to subscription plans, usage limits or prices of the tools I use.
 
 ## Score lower
@@ -22,6 +24,7 @@ Plain text. The daily run reads this before scoring. Edit any line to tune the b
 - Minor bug-fix-only releases (e.g. a Claude Code patch with only small fixes): one-liner at most.
 - Opinion pieces and hype without news.
 - Crypto, robotics hardware, chips — unless it is a genuine AI-wide milestone.
+- Niche developer tooling I don't use (local models, Datasette, personal CLI tools): skip unless it changes how I build products.
 
 ## Style
 - Plain English, short sentences, no hype words ("game-changer", "revolutionary").
