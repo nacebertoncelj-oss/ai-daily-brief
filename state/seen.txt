@@ -26,3 +26,16 @@ https://claude.com/changelog/microsoft-365-write-tools-turning-on
 https://simonwillison.net/2026/Dec/9/running-local-llms/
 https://openai.com/index/how-much-water-and-electricity-does-ai-use
 https://openai.com/index/violence-interventions-in-chatgpt
+https://www.figma.com/release-notes/?title=prototype-with-more-creative-controlprototype-with-more-creative-control
+https://claude.com/changelog/claude-duet-out-of-research-preview
+https://www.anthropic.com/news/risk-report-updates
+https://github.com/anthropics/claude-code/releases/tag/v2.1.345
+https://latent.space/p/lovable/
+https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+https://openai.com/index/reconstructing-molecular-structures-with-ai
+https://claude.com/changelog/accept-artifact-invites-existing-account
+https://latent.space/p/decision-models-security/
+https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
+https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
