@@ -39,3 +39,11 @@ https://claude.com/changelog/accept-artifact-invites-existing-account
 https://latent.space/p/decision-models-security/
 https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
 https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
+https://openai.com/index/introducing-gpt-6-3-astra
+https://openai.com/business/customer-stories/mozilla-firefox-security
+https://cryptography-letter.ai
+https://claude.com/changelog/dispatch-is-now-retired
+https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai
+https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed
+https://github.com/anthropics/claude-code/releases/tag/v2.1.346
+https://claude.com/changelog/status-page-uptime-from-requests
