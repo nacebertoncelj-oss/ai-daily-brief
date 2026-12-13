@@ -47,3 +47,5 @@ https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai
 https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed
 https://github.com/anthropics/claude-code/releases/tag/v2.1.346
 https://claude.com/changelog/status-page-uptime-from-requests
+https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/

@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-13",
+  "since": "2026-12-12",
+  "intro": "A quiet Saturday. No new releases from Anthropic, OpenAI, Google or Figma; the news was a reported slowdown in OpenAI's revenue and former lab safety staff pushing for new laws.",
+  "skipped_sources": [],
+  "items": [
+    {
+      "tier": "top",
+      "title": "OpenAI reportedly missed most of its November revenue targets",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
+      "published": "2026-12-12",
+      "importance": 6,
+      "relevance": 4,
+      "score": 10,
+      "what_happened": "According to the Wall Street Journal, as summarised by TechCrunch, OpenAI missed most of its revenue targets in November. Enterprise sales reportedly came in 42% below target, and consumer subscriptions also fell short. Corporate sales grew only 1% month over month and the consumer business 6%. OpenAI has not confirmed the figures.\n\nThe report says spending by some large customers, including GitHub, Jane Street and OpenRouter, fell sharply. An earlier WSJ report put annualized revenue at about $50 billion at the end of November, which suggests growth stalled for a couple of months.",
+      "why_it_matters": "The reasons given are price cuts earlier this year and a weak GPT-6.2 launch. Sam Altman is quoted saying \"Clearly, there was stuff people didn't like about 6.2.\" OpenAI is counting on GPT-6.3 Astra, released on Friday, to turn things around.\n\nIt shows how quickly business customers now move between labs when a model disappoints. That pressure is why prices keep falling and limits keep rising across the big providers.",
+      "for_your_work": "Nothing changes in your tools today. The practical point is that labs are competing hard for exactly your kind of usage, so expect more plan and limit changes in the coming weeks. Keep the habit of testing a real task on more than one model before you commit to a plan, rather than following launch-day reviews.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
+      "image_alt": "The OpenAI logo on a smartphone screen",
+      "image": "img/2026-12-13/73790d8918df.jpg"
+    },
+    {
+      "tier": "brief",
+      "title": "Former OpenAI and Anthropic safety staff join a push for laws that slow frontier AI",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "published": "2026-12-12",
+      "importance": 5,
+      "relevance": 4,
+      "score": 9,
+      "summary": "They joined the nonprofit Encode, which backs California's SB 27, a bill that could limit compute for AI-driven AI research and require waiting periods after model changes.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+      "image_alt": "The dome of the California State Capitol in Sacramento",
+      "image": "img/2026-12-13/eac2e6dd7c85.webp"
+    }
+  ],
+  "generated_at": "2026-12-13T10:07:19.352Z"
+}
