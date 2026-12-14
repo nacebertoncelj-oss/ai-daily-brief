@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-14",
+  "since": "2026-12-13",
+  "intro": "A quiet weekend in AI. The main news is a small Claude Code change in VS Code, plus early hands-on reports on what GPT-6.3 Astra can build.",
+  "skipped_sources": [],
+  "items": [
+    {
+      "tier": "top",
+      "title": "Claude in VS Code can now read your terminal and open tabs",
+      "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
+      "source": "Anthropic",
+      "published": "2026-12-13",
+      "importance": 4,
+      "relevance": 9,
+      "score": 13,
+      "what_happened": "In the Claude Code extension for VS Code, Claude can now see the commands you recently ran in the built-in terminal, their output, and which files you have open in tabs. You can ask \"why did my build fail?\" without pasting the error in.\n\nIn Auto (the default), Plan and Bypass permissions modes, Claude may look without asking. In Manual and Accept edits modes it asks first. Permission rules can make it always ask, or turn off terminal access, tab access, or both. Anthropic says it is not available in some setups, including third-party providers or with telemetry turned off.",
+      "why_it_matters": "Copying errors from the terminal into the chat is one of the most common small chores in agent coding. Removing it makes the loop of run, fail, fix shorter. It also means the agent sees more of your context by default, so it is worth knowing which permission mode you are in.",
+      "for_your_work": "If you run dev servers or builds for your prototypes in the VS Code terminal, just ask Claude what went wrong instead of pasting logs. If a terminal ever shows secrets (tokens, .env output), add a permission rule so Claude asks before reading the terminal, or turn terminal access off for that project.",
+      "image_url": "https://assets.claude.com/de521a73817aa092ac7eed5e1c55b39c40cb39ef.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
+      "image_alt": "Dark Claude panel in VS Code on a lavender background, showing a build question, a terminal lookup and Claude's one-line fix",
+      "image": "img/2026-12-14/4cdf45613ffc.jpg"
+    },
+    {
+      "tier": "short",
+      "title": "Simon Willison tests GPT-6.3 Astra on video, games and 3D",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Simon Willison",
+      "published": "2026-12-13",
+      "importance": 6,
+      "relevance": 7,
+      "score": 13,
+      "summary": "Two days after launch, Simon Willison reports that OpenAI's GPT-6.3 Astra is strong at 2D and 3D work. Asked for a video, it made a few reference images, then wrote its own animation engine (about 1,600 lines of C++) plus code for narration and music. In Codex it reworked a game he had built with Claude, and he notes Astra has a very recognisable default look for game screens. A Blender test produced detailed feathers but odd motion. He also found ChatGPT's memory had quietly added personal notes to the prompt. Useful as a realistic look at what the model does well.",
+      "image_url": "https://static.simonwillison.net/static/2026/triptych.jpg",
+      "image_alt": "Three-panel image of a pelican rescuing a crying kitten on a raft and showing it a phone with one like",
+      "image": "img/2026-12-14/d4fa5dd0d39f.jpg"
+    },
+    {
+      "tier": "brief",
+      "title": "Lenny's Podcast: Jeff Patton on what AI is not changing",
+      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "source": "Lenny's Newsletter",
+      "published": "2026-12-13",
+      "importance": 3,
+      "relevance": 5,
+      "score": 8,
+      "summary": "A 77-minute conversation with Jeff Patton on dropping the user story template, \"dancing bearware\" and the two things every great product team does.",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!Xcle!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4a3ebbb1-6d19-4d0b-8c51-e5263b1ba73d_3000x3000.png",
+      "image_alt": "Episode artwork for Lenny's Podcast with Jeff Patton",
+      "image": "img/2026-12-14/471bc9be03a3.jpg"
+    }
+  ],
+  "generated_at": "2026-12-14T07:34:22.429Z"
+}

@@ -49,3 +49,6 @@ https://github.com/anthropics/claude-code/releases/tag/v2.1.346
 https://claude.com/changelog/status-page-uptime-from-requests
 https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
 https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+https://claude.com/changelog/vs-code-reads-terminal-and-tabs
+https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
+https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what
