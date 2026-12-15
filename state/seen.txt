@@ -52,3 +52,16 @@ https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-t
 https://claude.com/changelog/vs-code-reads-terminal-and-tabs
 https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
 https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what
+https://claude.com/changelog/claude-design-built-into-claude
+https://openai.com/index/meet-skydive
+https://github.com/anthropics/claude-code/releases/tag/v2.1.347
+https://www.figma.com/blog/workflow-lab-mcp/
+https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+https://claude.com/changelog/home-screen-widgets-from-claude
+https://openai.com/business/customer-stories/coderabbit-design-production-codex
+https://claude.com/changelog/auto-model-router-beta
+https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how
+https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/
+https://openai.com/index/preserving-human-understanding
+https://claude.com/changelog/move-chats-into-projects
+https://openai.com/business/customer-stories/mixi-codex
