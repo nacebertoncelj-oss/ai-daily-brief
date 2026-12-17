@@ -86,3 +86,14 @@ https://openai.com/index/enterprise-ai-in-2027
 https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
 https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/
 https://www.anthropic.com/news/policy-principles-embedded-evaluators
+https://github.com/anthropics/claude-code/releases/tag/v2.1.349
+https://claude.com/changelog/sign-in-with-claude-is-now-available
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack
+https://www.figma.com/release-notes/?title=more-ways-to-manage-guidelines
+https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/
+https://claude.com/changelog/mcp-tunnels-is-generally-available
+https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud
+https://www.anthropic.com/news/model-hardware-standard-arm
