@@ -97,3 +97,10 @@ https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthro
 https://claude.com/changelog/mcp-tunnels-is-generally-available
 https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud
 https://www.anthropic.com/news/model-hardware-standard-arm
+https://www.anthropic.com/conjectures
+https://github.com/anthropics/claude-code/releases/tag/v2.1.352
+https://claude.com/changelog/dictate-with-quick-write
+https://claude.com/changelog/claude-sheets-is-generally-available
+https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/
+https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/
+https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/

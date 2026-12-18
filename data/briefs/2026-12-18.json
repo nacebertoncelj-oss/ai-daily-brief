@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-18",
+  "since": "2026-12-17",
+  "intro": "Anthropic put money behind AI-generated science, and shipped several Claude app features at once. Claude Code got a feature-heavy release.",
+  "skipped_sources": [],
+  "items": [
+    {
+      "tier": "top",
+      "title": "Anthropic launches Claude Conjectures, with up to $100M in grants to test AI-found leads in biology",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Anthropic",
+      "published": "2026-12-17",
+      "importance": 9,
+      "relevance": 7,
+      "score": 16,
+      "what_happened": "Anthropic had Claude agents study public genomics and protein-structure data for unusual patterns. Anthropic's scientists then turned the results into \"conjectures\": claims with strong evidence that have not yet been confirmed by experiment. The agents produced tens of thousands of candidates, and Anthropic is publishing a curated catalog of several hundred at conjectures.claude.com.\n\nAnthropic's own lab has preliminary evidence for four of them. One is a new family of RNA-guided DNA-cutting enzymes, which Anthropic calls FRIDGE. A technical paper came out with the announcement.\n\nAnthropic is also offering up to $100 million in grants. Each accepted project gets a $120,000 cash award and $100,000 in Claude credits.",
+      "why_it_matters": "This is a large, concrete bet that AI can generate scientific hypotheses faster than people can test them. The bottleneck moves to the lab. Anthropic is paying for that testing and requires grantees to publish results within six months, including null results.\n\nThe evidence so far is preliminary. The four supported conjectures are early results, not confirmed discoveries.",
+      "for_your_work": "Nothing to change in your tools today. Applicants must be at an academic or nonprofit institution and have Claude Enterprise or Team, so this is not open to you directly. It is worth watching as an example of agents doing long, open-ended analysis on public data, and of a human-review step built into the process.",
+      "image_url": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+      "image_alt": "Claude Conjectures in white capitals over a green and blue kaleidoscope pattern",
+      "image": "img/2026-12-18/af36977a379c.jpg"
+    },
+    {
+      "tier": "short",
+      "title": "Claude Code 2.1.352 adds stacked code review and per-parameter MCP rules",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "source": "Claude Code releases",
+      "published": "2026-12-17",
+      "importance": 5,
+      "relevance": 9,
+      "score": 14,
+      "summary": "This release adds /code-review --stack, which reviews a branch and the branches it is stacked on in one run, with findings grouped by branch. Settings files can now deny or ask on one parameter of an MCP tool, for example a GitHub pull request tool limited to certain repos. /diff gets tabs for each repository in a session, including ones added with /add-dir. Fast mode (/fast) now works on Claude Models on Google Cloud for Opus 5.5 and the newest Fable. The /claude-api skill now uses the Anthropic Rust SDK in Rust projects. Several fixes cover headless resume and Bash permission prompts.",
+      "image": "img/2026-12-18/e912f91940f7.png",
+      "image_alt": "Screenshot of Claude Code releases page",
+      "image_credit": "github.com"
+    },
+    {
+      "tier": "short",
+      "title": "Claude Desktop can now dictate into any app with Quick write",
+      "url": "https://claude.com/changelog/dictate-with-quick-write",
+      "source": "Claude app release notes",
+      "published": "2026-12-17",
+      "importance": 5,
+      "relevance": 8,
+      "score": 13,
+      "summary": "Quick write is a beta in Claude Desktop that types what you say wherever your cursor is, in any app. Turn on \"Dictate anywhere\" in Settings, then hold Right Command on macOS (Right Ctrl on Windows and Linux) and speak. Cleanup is on by default and handles self-corrections as you talk; you can switch it off to keep your exact words. On macOS it needs Accessibility and Microphone access. It works on Free, Pro, Max and Ultra plans. Where a company device policy is set, an admin must enable it first. You could use it to dictate prompts or Slack replies.",
+      "image_url": "https://assets.claude.com/87d3809941efed2ffb9db6cd34dd8b32cbfbf965.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
+      "image_alt": "Screenshot of the Dictate with quick write feature in Claude Desktop",
+      "image": "img/2026-12-18/d06af1849437.jpg"
+    },
+    {
+      "tier": "short",
+      "title": "Claude Sheets, Whiteboards and Motion leave beta",
+      "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+      "source": "Claude app release notes",
+      "published": "2026-12-17",
+      "importance": 6,
+      "relevance": 7,
+      "score": 13,
+      "summary": "Three Claude app features are now generally available. Claude Sheets builds editable spreadsheets with tabs and formulas from a chat. It adds connector-filled tabs, scenario sliders, chart descriptions, pivot tables and larger sheets, and rolls out to all plans including Free. Claude Whiteboards is a shared board where Claude can group notes by theme or turn the board into a doc or deck; boards cannot be shared by link on the Free plan. Claude Motion turns your charts, text and shapes into animations that Claude writes as code, for Team and Enterprise. On Enterprise, all three turn on by default on January 6.",
+      "image_url": "https://assets.claude.com/8ebe0d9b855259bc06981428976162a843695189.png",
+      "image_alt": "Screenshot of a recruiting tracker spreadsheet built in Claude Sheets",
+      "image": "img/2026-12-18/cfe5f1d32bf1.png"
+    },
+    {
+      "tier": "brief",
+      "title": "Mistral releases Mistral 5 Nano and Flash open-weight models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch",
+      "published": "2026-12-17",
+      "importance": 7,
+      "relevance": 4,
+      "score": 11,
+      "summary": "Mistral says its 422B-parameter Flash 5 matches DeepSeek V4.1 Flash and its small Nano runs on one H100, with performance it describes as on par with Claude Haiku 5.5; these are Mistral's claims.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
+      "image_alt": "Press photo used by TechCrunch for its Mistral story",
+      "image": "img/2026-12-18/abfac8affe80.webp"
+    },
+    {
+      "tier": "brief",
+      "title": "Lovable can now build native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch",
+      "published": "2026-12-17",
+      "importance": 5,
+      "relevance": 5,
+      "score": 10,
+      "summary": "Lovable apps are built with Expo and React Native, it helps with app store submission, and a first mobile app is free through year-end."
+    },
+    {
+      "tier": "brief",
+      "title": "Thinking Machines opens a limited preview of its real-time model",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "published": "2026-12-17",
+      "importance": 6,
+      "relevance": 4,
+      "score": 10,
+      "summary": "Inkling Interaction handles voice, video and screen sharing at once; US users get a six-minute web demo, and developers join a waitlist."
+    }
+  ],
+  "generated_at": "2026-12-18T04:02:11.762Z"
+}
