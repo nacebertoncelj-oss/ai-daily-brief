@@ -104,3 +104,10 @@ https://claude.com/changelog/claude-sheets-is-generally-available
 https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/
 https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/
 https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/
+https://www.anthropic.com/news/expanding-safeguards-ai-research
+https://github.com/anthropics/claude-code/releases/tag/v2.1.353
+https://claude.com/changelog/auto-mode-changes-february-16
+https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
+https://claude.com/changelog/files-now-work-with-connectors
+https://claude.com/changelog/saved-logins-for-browser-tasks
+https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
