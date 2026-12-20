@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-20",
+  "since": "2026-12-19",
+  "intro": "A quiet Saturday. The main story is the pushback to Anthropic's new limits on AI research, plus a roundup of Claude Code and Claude app changes from last week.",
+  "skipped_sources": [],
+  "items": [
+    {
+      "tier": "top",
+      "title": "Anthropic's limits on AI research draw heavy criticism",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "published": "2026-12-19",
+      "importance": 7,
+      "relevance": 9,
+      "score": 16,
+      "what_happened": "Anthropic co-founder Sam McCandlish announced new limits on how its models can be used for AI research. In the next version of Opus, research on pretraining will be blocked. Users are told when their work is blocked and can carry on with an older model. McCandlish said he expected the move to be unpopular.\n\nHe said the goal is to keep models from moving much beyond Claude Opus 5.5 in AI research. His argument is that \"compute multipliers\" could let models do the same work with fewer chips, which could spread dangerous models or help China. He also said Anthropic would prefer laws that set a 60 to 90 day waiting period for all frontier developers. He admitted that an earlier safeguard weakened Claude's answers without telling users.",
+      "why_it_matters": "Reaction has been sharp. One count found 291 posts against the decision and eight for it. Epic Games CEO Tim Sweeney said it is \"absolutely not a safety feature\". David Sacks argued that calling competition a safety problem lets anti-competitive moves pass as safety measures.\n\nThis is a lab limiting what its own product may be used for, on the grounds of safety, which is a new kind of restriction.",
+      "for_your_work": "If you build with Claude for product work, the limit targets pretraining research, not everyday coding or design tasks. The visible change is that some requests may be blocked on the next Opus, with a notice. Watch the release notes for how the notice looks and which prompts trigger it.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+      "image_alt": "Press photo used by TechCrunch for its Anthropic story",
+      "image": "img/2026-12-20/7a4ffd5646d5.webp"
+    },
+    {
+      "tier": "short",
+      "title": "Claude changelog: what shipped December 14 to 18",
+      "url": "https://claude.com/changelog/also-shipped-december-14-2026",
+      "source": "Claude",
+      "published": "2026-12-19",
+      "importance": 5,
+      "relevance": 9,
+      "score": 14,
+      "summary": "Anthropic's weekly roundup lists many small changes. /code-review --stack reviews a branch and the branches stacked under it, and with --comment each finding goes to its own pull request. /diff now gives each repository its own tab, including ones added with /add-dir. Shift+Left at an empty prompt lets you select text in fullscreen, and Ctrl+] opens the link under the cursor. In Slack, mentioning Claude with !effort xhigh sets its effort for that thread. For admins, a new pluginRedirects setting moves users to an approved copy of a plugin.",
+      "image_url": "https://assets.claude.com/68d96e266a3e378dfc2a9ecfd63b8a63eb47ec46.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
+      "image_alt": "Header image for the Claude changelog entry Also shipped this week: December 14 to 18",
+      "image": "img/2026-12-20/450d4ec521d9.jpg"
+    },
+    {
+      "tier": "brief",
+      "title": "Three labs ship live voice and video models in three days",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "source": "Latent Space",
+      "published": "2026-12-19",
+      "importance": 6,
+      "relevance": 5,
+      "score": 11,
+      "summary": "Latent Space reports that OpenAI, Google and Thinking Machines each released a live, two-way model in three days, and that GPT-Live-1.2 led on benchmarks.",
+      "image_url": "https://latent.space/og/card/post/ainews-gpt-live-1-2/b6828099751af8362e907b9db563d8493a38eb2c339b7099910d29fe4caede3b.png",
+      "image_alt": "Latent Space card for the AINews post on live duplex AI",
+      "image": "img/2026-12-20/38ee3202ecec.jpg"
+    },
+    {
+      "tier": "brief",
+      "title": "FAA whistleblower says AI tool rollout confuses air traffic controllers",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "published": "2026-12-19",
+      "importance": 5,
+      "relevance": 3,
+      "score": 8,
+      "summary": "A controller told Congress that the hasty rollout of the SMART system led to recommendations that clashed with local experts; the FAA chief says there is no evidence of AI problems.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+      "image_alt": "Passenger plane on an airport runway",
+      "image": "img/2026-12-20/18ad8b9199e9.webp"
+    }
+  ],
+  "generated_at": "2026-12-20T10:24:06.620Z"
+}

@@ -111,3 +111,7 @@ https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
 https://claude.com/changelog/files-now-work-with-connectors
 https://claude.com/changelog/saved-logins-for-browser-tasks
 https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
+https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
+https://claude.com/changelog/also-shipped-december-14-2026
+https://latent.space/p/ainews-gpt-live-1-2/
+https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/
