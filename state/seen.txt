@@ -115,3 +115,6 @@ https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safet
 https://claude.com/changelog/also-shipped-december-14-2026
 https://latent.space/p/ainews-gpt-live-1-2/
 https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/
+https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
+https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
+https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift
