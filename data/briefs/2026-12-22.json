@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-22",
+  "since": "2026-12-21",
+  "intro": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, which is the big news for your daily tools. OpenAI announced a new access program and a physics result.",
+  "skipped_sources": [
+    "Claude Code releases"
+  ],
+  "items": [
+    {
+      "tier": "top",
+      "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Anthropic",
+      "published": "2026-12-21",
+      "importance": 9,
+      "relevance": 10,
+      "score": 19,
+      "what_happened": "Anthropic released two new models, Claude Opus 5.6 and Claude Sonnet 5.6. Both are available today on all platforms, including AWS, Google Cloud and Microsoft Foundry. In the Claude apps they are on all paid plans, and free users get Sonnet 5.6.\n\nOpus 5.6 costs $4 per million input tokens and $20 per million output tokens. Sonnet 5.6 costs $2 and $10. Anthropic says Opus 5.6 beats Opus 5.5 at a similar or lower cost per task, and Sonnet 5.6 gives substantially better results than Sonnet 5.5. It says Opus 5.6 is stronger at complex coding and 3D design, and Sonnet 5.6 at everyday reports, reviews and bug fixes.\n\nOn Artificial Analysis's index, Opus 5.6 at max effort scores 65, which Artificial Analysis says is the top score. Anthropic notes that Sonnet 5.6 pulls more tools into its context and costs about 10% more at default levels in Claude Code. Setting its effort to Low lowers the cost.",
+      "why_it_matters": "This is a real step up from the 5.5 models at a similar price. In Anthropic's own tests, Opus 5.6 completed tasks that Opus 5.5 did not finish in the same time limit. The Anthropic charts also show Opus 5.6 at lower effort levels scoring above Opus 5.5 at higher ones, so you may get better results for less.",
+      "for_your_work": "In Claude Code, pick Opus 5.6 in the model menu to try it. Per the Claude Code release notes, the default stays on Opus 5.5 for now on some setups, and fast mode on Opus 5.6 is not available everywhere yet.\n\nIf Sonnet 5.6 costs more than you expect in long Claude Code sessions, set its effort to Low. Re-run one or two of your hard prompts, such as a Figma-to-code job, on Opus 5.6 to see if the result changes.",
+      "image_url": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+      "image_alt": "Announcement graphic for Claude Opus 5.6 and Claude Sonnet 5.6",
+      "image": "img/2026-12-22/6107eeedbfa4.jpg"
+    },
+    {
+      "tier": "short",
+      "title": "Anthropic holds a new frontier model back from capabilities research for 14 days",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source": "Anthropic",
+      "published": "2026-12-21",
+      "importance": 8,
+      "relevance": 6,
+      "score": 14,
+      "summary": "Anthropic published a post titled \"Piloting a speed limit on AI self-improvement\". It describes what the company learned from holding a new frontier model back from capabilities research for 14 days. The idea is to slow down how fast AI models are used to improve AI models, so people have time to check them. I read only the post's summary line, not the full text, so details of the method and results are not covered here. It is a policy story rather than a product change, but it shows how a major lab plans to handle faster AI progress.",
+      "image_url": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+      "image_alt": "Illustration for Anthropic's post on a speed limit for AI self-improvement",
+      "image": "img/2026-12-22/bf3fb0c2f791.jpg"
+    },
+    {
+      "tier": "brief",
+      "title": "OpenAI launches Voyager, a program for early access to its next AI advances",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "published": "2026-12-21",
+      "importance": 7,
+      "relevance": 4,
+      "score": 11,
+      "summary": "OpenAI says Voyager gives companies and researchers access to the next major leaps in AI capabilities, to solve longstanding problems.",
+      "image_url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+      "image_alt": "OpenAI Voyager title beneath a teal mesh, green particles and a curling cyan wave",
+      "image": "img/2026-12-22/3283c9d83594.jpg"
+    },
+    {
+      "tier": "brief",
+      "title": "OpenAI says GPT-Ada helped physicists in two preprints",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "published": "2026-12-21",
+      "importance": 7,
+      "relevance": 4,
+      "score": 11,
+      "summary": "In two preprints, physicists describe using GPT-Ada to model an accelerating universe and to move closer to simulating the Standard Model in real time.",
+      "image": "img/2026-12-22/a187c45c0a59.png",
+      "image_alt": "Screenshot of OpenAI page",
+      "image_credit": "openai.com"
+    }
+  ],
+  "generated_at": "2026-12-22T07:37:05.993Z"
+}
