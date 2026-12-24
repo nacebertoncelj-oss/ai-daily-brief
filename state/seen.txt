@@ -130,3 +130,13 @@ https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-chall
 https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
 https://mistral.ai/news/mistral-discovery/
 https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites
+https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
+https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+https://openai.com/index/surprising-agent-behavior-in-eim1
+https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now
+https://latent.space/p/openai-agentic-modes/
+https://openai.com/index/animating-worlds
+https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why
+https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+https://www.anthropic.com/research/tools-for-a-golden-library
+https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os
