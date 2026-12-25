@@ -140,3 +140,7 @@ https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why
 https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
 https://www.anthropic.com/research/tools-for-a-golden-library
 https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os
+https://calif.io/research/airdrop
+https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/
+https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects
+https://latent.space/p/greptile/

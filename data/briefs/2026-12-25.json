@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-25",
+  "since": "2026-12-24",
+  "intro": "A quiet holiday day with no model launches. The main story is a security one: update your Apple devices, because a flaw reported by OpenAI and Anthropic researchers, among others, can be used to break into an iPhone over AirDrop.",
+  "skipped_sources": [],
+  "items": [
+    {
+      "tier": "top",
+      "title": "An iPhone flaw reported by AI lab researchers allows break-ins over AirDrop, with no tap needed",
+      "url": "https://calif.io/research/airdrop",
+      "source": "Calif",
+      "published": "2026-12-24",
+      "importance": 7,
+      "relevance": 8,
+      "score": 15,
+      "what_happened": "Security firm Calif showed how to take over an iPhone running iOS 27.3 by sending it a PDF over AirDrop. Nobody touches the phone. It works even when AirDrop is set to Contacts Only.\n\nThe attack starts with a bug in how Apple checks security certificates, which lets a laptop pose as the phone's owner. Calif then added its own unpublished exploits to take full control. Apple fixed the certificate bug in iOS 27.3.1 on December 21.\n\nApple credits the security firm Substrate with the find. It also lists later reports from OpenAI's Codex Security, a researcher working with Anthropic, and an independent researcher.",
+      "why_it_matters": "Apple's own notes only say the bug could let an attacker intercept network traffic. Calif's work shows it can do more than that, and the details are now public.\n\nIt also shows AI labs becoming a regular part of security research. The same update fixes a second flaw, credited to OpenAI's Maddie Stone and Bill Marczak of The Citizen Lab. Apple says that one may have been used in an extremely sophisticated attack on specific people. Neither credit says how much of the work was done by an AI model.",
+      "for_your_work": "Update your iPhone to iOS 27.3.1 today, and update every other device on your Apple account too. Calif warns that one hacked device can be used to attack the others, even patched ones.\n\nIf you keep an older test phone for app builds, include it. If a device cannot be updated, set AirDrop to Receiving Off. Contacts Only does not protect you from this bug.",
+      "image_url": "https://calif.io/og/airdrop.jpg",
+      "image_alt": "Poster for Calif's AirDrop research, titled AirDrop Me If You Can",
+      "video": {
+        "title": "Calif's demo of the AirDrop attack on iOS 27.3",
+        "url": "https://www.youtube.com/watch?v=m-ISd0yRGlQ"
+      },
+      "image": "img/2026-12-25/dcf23ef3f34b.jpg"
+    },
+    {
+      "tier": "short",
+      "title": "The to-do app Things now connects to Claude and Claude Code",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch",
+      "published": "2026-12-24",
+      "importance": 4,
+      "relevance": 8,
+      "score": 12,
+      "summary": "Things 3.26, released December 22, adds two official MCP servers in public beta. The Mac one lets Claude read, create and reorganise everything in the app, and it can be added to Claude Code with one terminal command. The cloud one works from your phone but cannot read your existing to-dos. It can only add new items and edit those during the chat. Both are off by default. With the Mac server, the to-dos Claude reads become part of your chat history, so think about client data first. Update Things on every device before connecting the cloud server, because older versions will stop syncing.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+      "image_alt": "The Things app icon surrounded by friendly robots",
+      "image": "img/2026-12-25/d86312f8c582.webp"
+    },
+    {
+      "tier": "short",
+      "title": "ChatGPT and Codex can now make sound effects for apps, games and videos",
+      "url": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects",
+      "source": "The Next Web",
+      "published": "2026-12-24",
+      "importance": 5,
+      "relevance": 7,
+      "score": 12,
+      "summary": "OpenAI has added sound generation to Codex and to Work mode in ChatGPT. You describe what you want and get effects, background ambience, instrumental music or speech, which can be timed to moments in a video. It is rolling out to all paid plans on web and desktop, and is not in the API yet. It cannot make songs with vocals, clone a voice or edit audio you upload, and the output carries an inaudible watermark. If you have a paid ChatGPT plan, it is a quick way to try interface sounds in a prototype.",
+      "image_url": "https://media.thenextweb.com/2026/10/chatgpt-website-iphone-safari-dark-desk.jpg",
+      "image_alt": "The ChatGPT website open on an iPhone on a dark desk",
+      "image": "img/2026-12-25/bcca48bc4541.jpg"
+    },
+    {
+      "tier": "brief",
+      "title": "Greptile's CEO on when to let an AI reviewer merge code by itself",
+      "url": "https://latent.space/p/greptile/",
+      "source": "Latent Space",
+      "published": "2026-12-24",
+      "importance": 4,
+      "relevance": 7,
+      "score": 11,
+      "summary": "In an 85-minute episode, Daksh Gupta covers independent review, the cost of bad comments, and why his answer depends on whether a change touches billing.",
+      "image_url": "https://latent.space/og/card/post/greptile/405efea0fa2ab10bd3cc5b261c938d112d768bdfaf6b4212d1b9d336eb84653e.png",
+      "image_alt": "Latent Space title card for the episode with Greptile CEO Daksh Gupta",
+      "video": {
+        "title": "The Death of Human Code Review? Greptile CEO Daksh Gupta",
+        "url": "https://www.youtube.com/watch?v=-qR0XiuQCDo"
+      },
+      "image": "img/2026-12-25/4e0f15237f1c.jpg"
+    }
+  ],
+  "generated_at": "2026-12-25T09:12:14.125Z"
+}
