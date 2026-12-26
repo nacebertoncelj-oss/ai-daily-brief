@@ -144,3 +144,6 @@ https://calif.io/research/airdrop
 https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/
 https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects
 https://latent.space/p/greptile/
+https://simonwillison.net/2026/Dec/26/sholto-douglas/
+https://simonwillison.net/2026/Dec/25/pelican-brass-band/
+https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
