@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-28",
+  "since": "2026-12-27",
+  "intro": "A quiet Sunday with no new models and no Claude or Figma releases. Security led the news: a reported AI-assisted attack on Chinese payment firms, and new Gemini limits on code-breaking work.",
+  "skipped_sources": [],
+  "items": [
+    {
+      "tier": "top",
+      "title": "AI-assisted attacks reportedly hit more than 50 payment firms in China",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch",
+      "published": "2026-12-27",
+      "importance": 7,
+      "relevance": 6,
+      "score": 13,
+      "what_happened": "More than 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks during Christmas week, according to the Chinese outlet Caixin. At least one business lost hundreds of thousands of dollars.\n\nThe attackers are believed to have broken into internal business systems, then used their direct connections to banks to start unauthorized payments. Many victims used business management (ERP) software from providers such as Kingdee. It is not clear whether flaws in that software played a role, or which AI tools were used.\n\nTechCrunch also lists recent breaches in Japan, South Korea, Singapore and Australia. AI is suspected in some of them, but not confirmed.",
+      "why_it_matters": "Caixin says these are the first reported cases in China since AI-linked attacks on financial systems began rising worldwide in late September.\n\nThe reported method matters more than the AI label. Once inside a company's system, the attackers could use a trusted connection to move money.",
+      "for_your_work": "The same weak point can exist in small apps and agent setups: one compromised account or tool can use every connection it has. Check which of your MCP connectors and API keys can write, send or pay, and remove the access you do not need.\n\nIf you build something that triggers payments or other actions that are hard to undo, ask for a separate confirmation outside the main system.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
+      "image_alt": "Graphic of a digital padlock",
+      "image": "img/2026-12-28/7f0cab91c6ea.webp"
+    },
+    {
+      "tier": "short",
+      "title": "Armin Ronacher's year in review: slow checks, not people, now hold coding agents back",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "source": "Armin Ronacher",
+      "published": "2026-12-27",
+      "importance": 5,
+      "relevance": 7,
+      "score": 12,
+      "summary": "Developer Armin Ronacher says he was “very wrong” in January, when he thought models had peaked. He now sees slow systems as the main limit on coding agents: checking a change takes minutes when it should take milliseconds. He also warns that some projects can no longer be changed without agents, because scripts and build setups are not maintained for people. This is an opinion piece, but it suggests two useful checks for your projects. Time how long your tests and build take, since an agent waits for them on every loop. Then make sure you can still run the project by hand.",
+      "image_url": "https://lucumr.pocoo.org/social/2026-12-27-endings-and-beginnings-social.png",
+      "image_alt": "Social card for the blog post Endings and Beginnings",
+      "image": "img/2026-12-28/737bcc56278e.jpg"
+    },
+    {
+      "tier": "short",
+      "title": "Google starts blocking Gemini from helping to break encryption",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "published": "2026-12-27",
+      "importance": 7,
+      "relevance": 5,
+      "score": 12,
+      "summary": "Google is rolling out safeguards on its latest Gemini models, currently Carbon and Neon, to stop them being used to break widely used cryptography. It will also make the ban more explicit in its usage policy. Google expects the limits to affect only “a limited number of very specific requests”, but admits that some harmless ones may be refused. Security reviews, moving code to post-quantum encryption, and studying cryptography should still work. Claude has had safeguards in the same area since earlier this month. If you use Gemini for normal app security, you should notice little change.",
+      "image_url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
+      "image_alt": "Header image of Google DeepMind's post on Gemini cryptanalysis safeguards",
+      "image": "img/2026-12-28/746efbd35a3d.webp"
+    },
+    {
+      "tier": "brief",
+      "title": "Simon Willison: coding agents make it cheap to clean up technical debt now",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "source": "Simon Willison",
+      "published": "2026-12-27",
+      "importance": 3,
+      "relevance": 6,
+      "score": 9,
+      "summary": "He now gives refactors to an agent as a side task, asks it to update tests, docs and every use of the code, then reviews the result minutes later.",
+      "image": "img/2026-12-28/6e2a2ec6bfd5.png",
+      "image_alt": "Screenshot of Simon Willison page",
+      "image_credit": "simonwillison.net"
+    },
+    {
+      "tier": "brief",
+      "title": "Trump reportedly warns Republicans that the AI chip export bill could lead to war",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "published": "2026-12-27",
+      "importance": 6,
+      "relevance": 3,
+      "score": 9,
+      "summary": "The message, reported by Axios, clashes with his Thursday statement that he would sign the bill, which becomes law unless he vetoes it before the end of the year.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
+      "image_alt": "Donald Trump and Xi Jinping before a dinner at the G20 summit in Doral, Florida",
+      "image": "img/2026-12-28/8d0898715723.webp"
+    }
+  ],
+  "generated_at": "2026-12-28T10:19:14.527Z"
+}
