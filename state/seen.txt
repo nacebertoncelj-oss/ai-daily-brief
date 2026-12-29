@@ -155,3 +155,12 @@ https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/
 https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
 https://simonwillison.net/2026/Dec/27/hn-51072289/
 https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
+https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor
+https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
+https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/
+https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban
+https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents
+https://latent.space/p/ai-media-2026/
+https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
+https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
