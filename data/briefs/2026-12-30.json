@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-30",
+  "since": "2026-12-29",
+  "intro": "A quiet day for launches, but not for Anthropic: it is removing hidden code from Claude Desktop that collected details about some users' computers. The rest is one useful agent workflow, a look at 2027 prices and some policy news.",
+  "skipped_sources": [
+    "Hacker News (AI stories with 200+ points)"
+  ],
+  "items": [
+    {
+      "tier": "top",
+      "title": "Anthropic removes hidden device check from Claude Desktop after backlash",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "Anthropic",
+      "published": "2026-12-29",
+      "importance": 7,
+      "relevance": 9,
+      "score": 16,
+      "what_happened": "Anthropic has ended a test that collected details about some users' computers through Claude Desktop. A developer known as WildVariable found the undocumented module, called Umber Finch, by taking the Windows app apart. They reported that it made 153 system queries and could fill 136 data fields.\n\nAnthropic says it was a fraud check aimed at people who create fake accounts in bulk and resell them. It ran from December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts using the app. It collected hashed device identifiers, hardware details, security, network and region settings, and whether certain tools were present.\n\nThe company says it did not read chats, documents or anything typed. It is deleting the data and removing the code.",
+      "why_it_matters": "Users were not clearly told about the check. Anthropic admits the code was broader than the test needed and could have allowed access to data it did not collect. It promises to be more open about similar tests.\n\nDesktop AI apps often get wide access to a computer, so trust matters more than with a normal app. Latent Space reports that some well-known engineers uninstalled Claude Desktop in protest.",
+      "for_your_work": "Update Claude Desktop. The code is gone from version 20.3155.2 on the default “stable” channel, and from 20.9373.0 on “latest”. The iOS and Android apps had related code too. It is switched off, and app updates will remove it.\n\nClaude Code in the terminal, Team and Enterprise plans, and API accounts were not part of the test. A personal account used on a work computer may have been, so tell your IT team if that applies to you.\n\nFinding an Umber Finch file does not mean your data was collected. Anthropic says the app created it before asking for permission to run the check.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "image_alt": "The Verge's illustration for its story on the Claude Desktop device check",
+      "image_credit": "theverge.com",
+      "image": "img/2026-12-30/6e3a2c1fac20.webp"
+    },
+    {
+      "tier": "short",
+      "title": "How Simon Willison got coding agents to edit his demo videos",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "source": "Simon Willison",
+      "published": "2026-12-29",
+      "importance": 4,
+      "relevance": 8,
+      "score": 12,
+      "summary": "Willison published 25 short product demos in December, and AI models edited the last few on their own. He records one long take, exports the MP4, creates subtitles with MacWhisper, then gives both files to Claude Code or Codex. He says the result was as good as his own editing, or slightly better. Keeping one long conversation helped, because feedback on early videos carried over to later ones. Claude also turned each video into a web page with a transcript and screenshots, and he has shared that step as a skill. You could try the same with your next prototype demo.",
+      "image_url": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp",
+      "image_alt": "A grid of 25 video thumbnails from the Datasette advent calendar",
+      "image": "img/2026-12-30/2177b0aa6983.webp"
+    },
+    {
+      "tier": "brief",
+      "title": "A Verge writer tests Claude's docs and slides, and worries about bland office work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "published": "2026-12-29",
+      "importance": 4,
+      "relevance": 6,
+      "score": 10,
+      "summary": "Turning a chat into a document is useful, the writer says, but it soon became hard to tell which ideas were theirs and which were Claude's.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=2.5956566701138%2C0%2C94.808686659772%2C100&w=1200",
+      "image_alt": "Screenshot of Claude's office tools",
+      "image": "img/2026-12-30/49b4bc357a9f.webp"
+    },
+    {
+      "tier": "brief",
+      "title": "Investors expect AI to get cheaper to use but costlier to build in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch",
+      "published": "2026-12-29",
+      "importance": 5,
+      "relevance": 5,
+      "score": 10,
+      "summary": "Investors and founders predict lower prices per token and more use of open-weight models, while one expects the cost of renting AI chips to double.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
+      "image_alt": "Lead image of TechCrunch's article on AI costs in 2027",
+      "image": "img/2026-12-30/8d41f565bffe.webp"
+    },
+    {
+      "tier": "brief",
+      "title": "Why slow answers still hold back voice agents",
+      "url": "https://latent.space/p/dailygram/",
+      "source": "Latent Space",
+      "published": "2026-12-29",
+      "importance": 4,
+      "relevance": 5,
+      "score": 9,
+      "summary": "Daily co-founder Kwindla Hultman Kramer wants voice-agent models to start answering within 1.5 seconds in 95% of cases, a target some of the most accurate models miss.",
+      "image_url": "https://latent.space/og/card/post/dailygram/52bbb585e936198bf24f7f063dc7240c6a0f0cef4f3645e6db8fe2808bef7c52.png",
+      "image_alt": "Title card of the Latent Space episode with Kwindla Hultman Kramer",
+      "video": {
+        "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+        "url": "https://www.youtube.com/watch?v=Qsw8ZwEOick"
+      },
+      "image": "img/2026-12-30/c346b4ad0264.jpg"
+    },
+    {
+      "tier": "brief",
+      "title": "Meta's AI chief apologizes after a leaked recording",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "published": "2026-12-29",
+      "importance": 5,
+      "relevance": 4,
+      "score": 9,
+      "summary": "Alexandr Wang privately told founders that AI will beat humans at building businesses, The New York Times reported; he apologized for his language but says excerpts lacked context.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
+      "image_alt": "Alexandr Wang, chief AI officer of Meta",
+      "image": "img/2026-12-30/5c92e73cbc97.webp"
+    },
+    {
+      "tier": "brief",
+      "title": "PlayStation's privacy policy lets Sony train AI on personal data",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge",
+      "published": "2026-12-29",
+      "importance": 5,
+      "relevance": 3,
+      "score": 8,
+      "summary": "The change took effect on September 29, but Sony only started telling users last week, and The Verge found no clear way to opt out.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "image_alt": "A PlayStation 5 console and controller on a blue illustrated background",
+      "image": "img/2026-12-30/daa450228ba7.webp"
+    },
+    {
+      "tier": "brief",
+      "title": "Democrats prepare to act on AI and Big Tech in the new Congress",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge",
+      "published": "2026-12-29",
+      "importance": 5,
+      "relevance": 3,
+      "score": 8,
+      "summary": "They take control of both chambers on January 3 after a campaign shaped partly by fears that AI data centers raise energy prices.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_alt": "A side view of a donkey with pixels overlaid",
+      "image": "img/2026-12-30/0adfb4180d39.webp"
+    }
+  ],
+  "generated_at": "2026-12-30T07:42:59.139Z"
+}
