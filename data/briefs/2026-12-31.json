@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-31",
+  "since": "2026-12-30",
+  "intro": "A day about trust and security in AI. The FBI is reportedly looking into the theft of Gemini code from Google, and Claude's use of an outside fraud checker raises new privacy questions.",
+  "skipped_sources": [],
+  "items": [
+    {
+      "tier": "top",
+      "title": "FBI reportedly investigates theft of Gemini 4 code from Google",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "published": "2026-12-30",
+      "importance": 9,
+      "relevance": 8,
+      "score": 17,
+      "what_happened": "The FBI is reportedly investigating a break-in at Google in which an attacker copied code from two Gemini models. The report comes from the Financial Times, which cites a person familiar with the matter.\n\nGoogle disclosed the attack on December 29. It says someone got into a separate cloud testing environment on December 24 and 25 by exploiting a vulnerability involving an employee credential. They took copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon.\n\nGoogle says it has blocked the access. It sees no signs of model tampering, insider involvement, or access to customer, user or training data. It has also seen no indication that its other models, including unreleased ones, were reached.",
+      "why_it_matters": "Google has not said whether the attacker also got the model weights, the numbers that make a trained model work. The Verge asked what exactly was taken and got no answer. Claims online that the weights leaked are not confirmed.\n\nThe difference is large. With the weights and enough computing power, someone could run a model outside Google's control. AI policy researcher Helen Toner says it would be the first known case of this at a leading AI company, and that Google should say clearly if it did not happen.",
+      "for_your_work": "Google says its products are running normally and that no customer or user data was accessed. Nothing in its statement asks Gemini users to take action.\n\nThe useful lesson is where the attacker got in: a test environment, through an employee credential. Check your own prototypes and staging projects for real API keys, old logins and access that nobody needs any more. Treat them as carefully as the live product.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "image_alt": "The Verge's illustration for its Google Gemini coverage",
+      "image": "img/2026-12-31/3c0fc708b5b5.webp"
+    },
+    {
+      "tier": "short",
+      "title": "Claude reportedly sent a private chat's title to a fraud detection company",
+      "url": "https://news.sulat.com/2026/12/31/claude-chat-titles-sift/",
+      "source": "Sulat",
+      "published": "2026-12-31",
+      "importance": 6,
+      "relevance": 10,
+      "score": 16,
+      "summary": "A Claude Desktop user published a request that carried a chat's title, its link and an account ID to Sift, a fraud detection company. It contained no messages. Sulat's reporter saw the same behavior when running Sift's script on a test page, but did not test a signed-in account. Sift is on Anthropic's public supplier list, but its privacy policy does not name the company. The reporter found no Anthropic response about titles. Updating the app does not remove Sift. For now, keep client names and other sensitive details out of chat titles. Renaming a chat does not undo what was already sent.",
+      "image_url": "https://news.sulat.com/wp-content/uploads/2026/12/claude-chat-titles-sift-hero-logo-labels.jpg",
+      "image_alt": "Sulat's lead illustration for its story on Claude chat titles and Sift",
+      "image": "img/2026-12-31/e9e18b5955d0.jpg"
+    },
+    {
+      "tier": "short",
+      "title": "Alibaba releases Qwen-Image-3.5, an image model built for long editing sessions",
+      "url": "https://neurohive.io/en/news/qwen-image-3-5-alibaba-image-editing-model/",
+      "source": "Neurohive",
+      "published": "2026-12-30",
+      "importance": 6,
+      "relevance": 7,
+      "score": 13,
+      "summary": "Alibaba says the model keeps an image stable through more than 100 edits in a row, though that claim has not been independently tested. It can combine up to 10 reference images and create PNGs with real transparency, which is handy for icons and product shots. The transparency and consistent-editing modes cannot be used together. In blind votes on Arena, it tied for third in image editing. A 1K image costs $0.012 to make, plus $0.008 for each input image. It is available through Alibaba's API, and the weights are not published. Try it on one asset that needs many small changes.",
+      "image_url": "https://neurohive.io/wp-content/uploads/2026/12/Qwen-Image-3.5-alibaba-770x433.png",
+      "image_alt": "Neurohive's lead image for its article on Qwen-Image-3.5",
+      "image": "img/2026-12-31/91b851119327.webp"
+    },
+    {
+      "tier": "short",
+      "title": "SpaceX engineers used Claude to help train Grok, New York Times reports",
+      "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+      "source": "The Next Web",
+      "published": "2026-12-30",
+      "importance": 7,
+      "relevance": 6,
+      "score": 13,
+      "summary": "The New York Times, citing more than a dozen current and former employees, says SpaceX engineers secretly used Claude's answers for over a year to improve Grok. Anthropic's terms forbid this. One project aimed for a million coding examples but stopped at 100,000. SpaceX reportedly ended access after Anthropic complained, and the Grok training team is still cut off. Elon Musk disputes the report and says he cut off access himself. He did not deny the training use, but called the number of examples \"microscopic\". Anthropic declined to comment. If you build with Claude, check its terms before using its output to train another model.",
+      "image_url": "https://media.thenextweb.com/2026/10/grok-logo-smartphone-laptop-keyboard.jpg",
+      "image_alt": "The Grok logo on a smartphone lying on a laptop keyboard",
+      "image": "img/2026-12-31/4155267bbf94.jpg"
+    },
+    {
+      "tier": "brief",
+      "title": "The Verge looks back at a year of AI security disasters",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge",
+      "published": "2026-12-30",
+      "importance": 5,
+      "relevance": 5,
+      "score": 10,
+      "summary": "It traces the run of incidents that began in April, and says outside safety auditors have emerged as a possible answer, though their power has limits.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "image_alt": "The Verge's illustration for its review of AI security in 2026",
+      "image": "img/2026-12-31/b6077621e860.webp"
+    },
+    {
+      "tier": "brief",
+      "title": "How Commure uses AI agents for medical billing",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "source": "Latent Space",
+      "published": "2026-12-30",
+      "importance": 4,
+      "relevance": 5,
+      "score": 9,
+      "summary": "Agents write and send about 70% of its appeals to insurers, but Commure's Dhruv Parthasarathy says getting claims right the first time matters more than automating follow-up calls.",
+      "image_url": "https://latent.space/og/card/post/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/d7e4805f773c22889bc84e45c89c68431a5faf77930325ad07f385e47409f1f2.png",
+      "image_alt": "Title card of the Latent Space episode with Dhruv Parthasarathy of Commure",
+      "video": {
+        "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+        "url": "https://www.youtube.com/watch?v=RlczppXDDs8"
+      },
+      "image": "img/2026-12-31/60dce354ea6c.jpg"
+    },
+    {
+      "tier": "brief",
+      "title": "How to turn off the Gemini pop-ups in Google Docs",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch",
+      "published": "2026-12-30",
+      "importance": 3,
+      "relevance": 5,
+      "score": 8,
+      "summary": "Open the Gemini menu above your document, choose “bottom bar preferences” and switch the bar off; Gmail's settings can disable smart features across Google Workspace.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800",
+      "image_alt": "Lead image of TechCrunch's guide to turning off AI in Google Docs",
+      "image": "img/2026-12-31/0c6eff5ac3ba.webp"
+    }
+  ],
+  "generated_at": "2026-12-31T09:11:26.916Z"
+}

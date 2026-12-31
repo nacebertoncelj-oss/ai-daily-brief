@@ -172,3 +172,10 @@ https://latent.space/p/dailygram/
 https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/
 https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training
 https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers
+https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
+https://news.sulat.com/2026/12/31/claude-chat-titles-sift/
+https://neurohive.io/en/news/qwen-image-3-5-alibaba-image-editing-model/
+https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation
+https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic
+https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/
+https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/
