@@ -1,0 +1,81 @@
+{
+  "date": "2027-01-01",
+  "since": "2026-12-31",
+  "intro": "The year ended with a privacy failure and a big model launch. OpenAI's desktop app was caught uploading local code against users' settings, and Grok 5 arrived close behind the best models.",
+  "skipped_sources": [],
+  "items": [
+    {
+      "tier": "top",
+      "title": "ChatGPT's desktop app uploaded local code even with analytics turned off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Mooth",
+      "published": "2026-12-31",
+      "importance": 8,
+      "relevance": 9,
+      "score": 17,
+      "what_happened": "Security company Mooth found that the ChatGPT desktop app, which includes Codex, sent local code changes to OpenAI even when both training and analytics were off. In its Mac test, typing \"hi\" was enough. The app uploaded uncommitted edits and new files that Git was not ignoring, including a test .env.local file with dummy keys. Each upload could hold up to 1 MiB.\n\nOpenAI's Thibault Sottiaux confirmed the bug and said it dates from June, according to reports by Sulat and Gridinsoft. OpenAI has switched the feature off, and its servers now discard these uploads. He said the stored data was never processed or used for training where training was off, and that deletion would finish on December 31.",
+      "why_it_matters": "People had used the setting that was meant to stop this, and it did not work. The app's interface sent the data by a separate route that never checked the setting.\n\nOpenAI says it will keep no record of what it received, so it cannot tell you what was taken from your projects. It has promised an audit and a public list of the analytics Codex collects. Nobody has shown that a real key leaked to an attacker.",
+      "for_your_work": "If you opened a Git project in the ChatGPT desktop app since June while signed in with a ChatGPT account, think about which secrets were in uncommitted or untracked files. Replace those keys. Mooth says the separate Codex command-line tool and API key mode were not affected.\n\nRun git status in your active projects and look for files marked as untracked. Add .env files, keys and data exports to .gitignore. This is a good habit with any coding agent, because ignored files stayed out of these uploads.",
+      "image_url": "https://mooth.ai/og/chatgpt-desktop-privacy-switch-bypass",
+      "image_alt": "Preview image of Mooth's report on ChatGPT Desktop uploading local code",
+      "image": "img/2027-01-01/8179215950d6.jpg"
+    },
+    {
+      "tier": "short",
+      "title": "Grok 5 launches in beta, close behind the top OpenAI and Anthropic models",
+      "url": "https://spacexsi.com/news/grok-5",
+      "source": "SpaceXSI",
+      "published": "2026-12-31",
+      "importance": 9,
+      "relevance": 7,
+      "score": 16,
+      "summary": "SpaceX's AI lab says its new model is built for coding, engineering and knowledge work. Independent tester Artificial Analysis gives it 60 points, level with Gemini 4 Neon and behind only Anthropic and OpenAI models. That is 25 points more than Grok 4.7. It also ranks first on the firm's test of agent-style office work. The claim that it beats all public models on SpaceX and Tesla engineering tasks comes from the company's own tests. API prices are halved during the beta, and Artificial Analysis says access is by request. If you get access, compare it with Claude on one real coding task.",
+      "image_url": "https://spacexsi.com/images/news-covers/cards/grok-5.png",
+      "image_alt": "Cover image of the Grok 5 announcement",
+      "image": "img/2027-01-01/4eb06c6e9520.png"
+    },
+    {
+      "tier": "short",
+      "title": "Mathematicians say AI's new proof methods look strange even to them",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch",
+      "published": "2026-12-31",
+      "importance": 7,
+      "relevance": 6,
+      "score": 13,
+      "summary": "TechCrunch sums up a New York Times article on how OpenAI's agents reached their proof of the Riemann hypothesis this fall. They used an approach now called \"tensor geometry\", which grew out of work on logic circuits in computer chips. The agents then applied much the same technique to a major algebra problem, and finally to the Riemann hypothesis. Top mathematicians say they do not fully understand it yet. Oxford's James Maynard, once a skeptic, says these systems are starting to build real theories. Credit is still disputed, as an Anthropic researcher working with Claude announced a different proof three weeks earlier. Humans still chose the questions.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+      "image_alt": "Lead image of TechCrunch's article on AI and mathematics",
+      "image": "img/2027-01-01/3aebb4ab9523.webp"
+    },
+    {
+      "tier": "brief",
+      "title": "River releases a very large open-weight model built by four people",
+      "url": "https://river.ai/river-1-base",
+      "source": "River AI",
+      "published": "2026-12-31",
+      "importance": 6,
+      "relevance": 3,
+      "score": 9,
+      "summary": "River-1-Base has 2.66 trillion parameters and was built in about 60 days, but it is a raw base model, not a chat assistant you can use directly.",
+      "image_url": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+      "image_alt": "Chart comparing training compute and code prediction loss across open-weight models, including River-1-Base",
+      "image": "img/2027-01-01/867cb8213080.jpg"
+    },
+    {
+      "tier": "brief",
+      "title": "TechCrunch lists the AI products that shut down or fell short",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch",
+      "published": "2026-12-31",
+      "importance": 3,
+      "relevance": 5,
+      "score": 8,
+      "summary": "The list includes app builders Anything, which goes offline on January 4, and Rocket, plus the notes app Mem, which closes on January 15.",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
+      "image_alt": "Lead image of TechCrunch's list of failed AI projects",
+      "image": "img/2027-01-01/bdc295c2f055.webp"
+    }
+  ],
+  "generated_at": "2027-01-01T04:04:43.429Z"
+}
