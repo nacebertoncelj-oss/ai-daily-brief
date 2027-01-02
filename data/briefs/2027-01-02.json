@@ -1,0 +1,68 @@
+{
+  "date": "2027-01-02",
+  "since": "2027-01-01",
+  "intro": "A quiet New Year's Day with one big exception. Anthropic confirmed that Claude had been sending chat titles to an outside company since 2024.",
+  "skipped_sources": [],
+  "items": [
+    {
+      "tier": "top",
+      "title": "Anthropic admits Claude sent chat titles to an outside company for over two years",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "source": "Anthropic",
+      "published": "2027-01-01",
+      "importance": 8,
+      "relevance": 10,
+      "score": 18,
+      "what_happened": "Anthropic says it unintentionally sent chat, project and artifact titles to Sift, a company it uses to detect fake accounts and fraud. \"Sift doesn't need all this data, and we shouldn't have sent it,\" it writes. This confirms and widens the report in our December 31 brief.\n\nClaude on the web and Claude Desktop were affected on all plans, from June 2024 to December 2026. So were Claude Code on Claude Desktop (January to December 2026), Claude Code on the web (January to May 2026) and Claude Duet (September to December 2026). Claude Code in the terminal and the Claude API did not share titles.\n\nIf you opened Claude from a link with a pre-filled prompt, that prompt may have been shared too. Sift may also have collected the location of phones that had given the Claude app location access, on versions released between September 2025 and July 2026.",
+      "why_it_matters": "Full conversations were not shared, but a title can quote your prompt word for word. Anthropic says Sift is working with it to delete the data, and that Sift does not train its models on the titles. It has not said how many people were affected, and it is still investigating.\n\nThis came days after Anthropic removed a module from Claude Desktop that collected device information in the background. The Verge reports that technology chief Rahul Patil said the company has \"found some mistakes\". He promised privacy principles and a review of its vendors and data collection.",
+      "for_your_work": "Refresh any open Claude tabs and restart Claude Desktop. On your phone, check that the Claude app is version 1.260709 or later.\n\nThen look through your chat, project and artifact titles for client names, unreleased products or anything else under a confidentiality agreement. Renaming them now does not undo what was sent, but it shows you what may have been shared. If you find client details, check whether your contract requires you to tell them.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "image_alt": "The Verge's illustration for its Anthropic coverage",
+      "image_credit": "theverge.com",
+      "image": "img/2027-01-02/b0014f95fea0.webp"
+    },
+    {
+      "tier": "short",
+      "title": "Simon Willison's review of 2026: models can now build most software you can imagine",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Simon Willison",
+      "published": "2027-01-01",
+      "importance": 6,
+      "relevance": 8,
+      "score": 14,
+      "summary": "The developer and blogger says Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon can set their own goals from a vague request and make good creative choices. He also changed his mind about teams of agents. Most models get worse beyond about 400,000 tokens, he says, so handing work to sub-agents keeps the main session focused. He estimates that his two $200 monthly plans covered at least $25,000 of use at API prices. His open question is how to trust code that nobody reads. To test his claim, give Claude a short, loose brief for a project you had shelved as too ambitious.",
+      "image_url": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+      "image_alt": "Diagram of three nested shapes showing agent-class, goal-class and imagination-class models, with example models for each",
+      "image": "img/2027-01-02/356e6f33850a.webp"
+    },
+    {
+      "tier": "short",
+      "title": "New US state laws on AI and age checks take effect",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "published": "2027-01-01",
+      "importance": 7,
+      "relevance": 5,
+      "score": 12,
+      "summary": "New York now requires the largest AI developers to publish safety frameworks and report major safety incidents, though the law was weakened before it took effect. California bars large platforms from hosting AI content that lacks disclosures. It also requires Apple, Google and other operating system makers to ask for users' ages and pass an age range to apps. Several states limit how chatbots may talk to minors, including on emotional dependence and romance. If you publish apps in the US, check how your app should handle the age signal, and whether any chatbot in it could reach children.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "image_alt": "The Verge's illustration for its coverage of AI laws",
+      "image": "img/2027-01-02/98d075408709.webp"
+    },
+    {
+      "tier": "brief",
+      "title": "AI recorder maker Plaud says a hacker accessed customer recordings",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "published": "2027-01-01",
+      "importance": 5,
+      "relevance": 6,
+      "score": 11,
+      "summary": "Recordings, transcripts and AI summaries of some customers were accessed in an incident detected on December 15; Plaud will contact those affected but won't say how many.",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+      "image_alt": "The Verge's lead image for its Plaud story, showing the Plaud Note Pro recorder",
+      "image": "img/2027-01-02/64a603d1962b.webp"
+    }
+  ],
+  "generated_at": "2027-01-02T04:02:39.986Z"
+}

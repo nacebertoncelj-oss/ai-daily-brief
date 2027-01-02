@@ -184,3 +184,7 @@ https://spacexsi.com/news/grok-5
 https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
 https://river.ai/river-1-base
 https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
+https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+https://simonwillison.net/2027/Jan/1/2026-in-llms/
+https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027
+https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
